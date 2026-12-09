@@ -674,7 +674,7 @@
 
 is_even = int(input("Enter Number from 1 to 20: "))
 
-number = 0
+number = []
 
 for is_even in number:
     
