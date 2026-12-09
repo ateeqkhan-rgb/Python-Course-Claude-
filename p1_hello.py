@@ -684,7 +684,7 @@ for is_even in number:
     else:
          print("Not Even Number!", False)    
 
-
+# pushing commit using vs code gui
 
 
 
