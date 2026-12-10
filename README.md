@@ -1,3 +1,3 @@
-# Learn Python
+# Learning Python
 
 Python From Zero To Hero
